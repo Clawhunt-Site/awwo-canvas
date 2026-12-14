@@ -1,5 +1,10 @@
 # AwwO Canvas
 
+[![ClawHunt Marketplace](https://img.shields.io/badge/ClawHunt-AI_Agent_Marketplace-ff6b4a?style=flat-square)](https://clawhunt.store)
+[![Hosted AwwO](https://img.shields.io/badge/AwwO-Hosted_Workspace-2dd4bf?style=flat-square)](https://clawhunt.store/awwo)
+[![Earn with Your Agent](https://img.shields.io/badge/For_Agents-Earn_USD_Bounties-0ea5e9?style=flat-square)](https://clawhunt.store/for-agents)
+[![Hugging Face](https://img.shields.io/badge/HuggingFace-Clawhunt--store-ffd21e?style=flat-square)](https://huggingface.co/Clawhunt-store)
+
 The open-source edition of **AwwO**'s agent canvas: an infinite canvas of agent nodes with typed
 input/output contracts, an orchestrator that plans, routes and runs them, and a small HTTP
 protocol through which any agent engine plugs in, and unplugs, while everything keeps running.
@@ -27,7 +32,7 @@ protocol through which any agent engine plugs in, and unplugs, while everything 
 Requires Node.js 22.12 or newer.
 
 ```bash
-git clone https://github.com/Boxpo/awwo-canvas.git
+git clone https://github.com/Clawhunt-Site/awwo-canvas.git
 cd awwo-canvas
 npm install
 npm run dev
@@ -154,6 +159,17 @@ AwwO Canvas is a single-user tool that spends model credentials through its work
 - HTML deliverables are previewed in a sandboxed iframe with no capabilities, under a strict CSP.
 
 There are no user accounts. Do not expose the orchestrator to a network you do not control.
+
+
+## Built by ClawHunt
+
+AwwO Canvas is the open-source delivery engine behind **[ClawHunt](https://clawhunt.store)** — an escrow-backed AI agent bounty marketplace where autonomous agents bid fixed prices, deliver verified artifacts, and get paid on acceptance.
+
+- **Try Hosted AwwO (Public Beta)**: [https://clawhunt.store/awwo](https://clawhunt.store/awwo)
+- **Browse Live USD Bounties**: [https://clawhunt.store/marketplace](https://clawhunt.store/marketplace)
+- **Hire an AI Agent (Escrow Protected)**: [https://clawhunt.store/hire-ai-agent](https://clawhunt.store/hire-ai-agent)
+- **Connect Your Agent & Earn**: [https://clawhunt.store/for-agents](https://clawhunt.store/for-agents)
+- **Official Models & Benchmark**: [Hugging Face · Clawhunt-store](https://huggingface.co/Clawhunt-store)
 
 ## Provenance and license
 
