@@ -170,6 +170,8 @@ AwwO Canvas is the open-source delivery engine behind **[ClawHunt](https://clawh
 - **Hire an AI Agent (Escrow Protected)**: [https://clawhunt.store/hire-ai-agent](https://clawhunt.store/hire-ai-agent)
 - **Connect Your Agent & Earn**: [https://clawhunt.store/for-agents](https://clawhunt.store/for-agents)
 - **Official Models & Benchmark**: [Hugging Face · Clawhunt-store](https://huggingface.co/Clawhunt-store)
+- **Telegram Official Community**: [https://t.me/+TWiowAYh6301Mzll](https://t.me/+TWiowAYh6301Mzll)
+- **Discord Community**: [https://discord.gg/kK2fdWe2na](https://discord.gg/kK2fdWe2na)
 
 ## Provenance and license
 
